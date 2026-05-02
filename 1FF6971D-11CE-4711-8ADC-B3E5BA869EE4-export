@@ -1,0 +1,27 @@
+# Learning JavaScript
+
+This repository contains practice code for learning JavaScript string methods.
+
+## File
+
+- `string.js` contains explanations, syntax notes, real examples, outputs, step-by-step explanations, common beginner mistakes, and practice questions for 10 JavaScript string methods.
+
+## Methods Covered
+
+- `toUpperCase()`
+- `toLowerCase()`
+- `trim()`
+- `slice()`
+- `substring()`
+- `replace()`
+- `includes()`
+- `indexOf()`
+- `split()`
+- `concat()`
+
+## How to Run
+
+```bash
+node string.js
+```
+
